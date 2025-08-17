@@ -1,0 +1,20 @@
+{
+  "name": "lowestbidwinproject",
+  "version": "1.0.0",
+  "description": "This smart contract implements a decentralized auction where the **lowest bid wins**. The seller sets the auction duration and minimum acceptable bid. Participants submit bids in ETH, and the one who offers the lowest valid bid by the end of the auction wins.",
+  "main": "index.js",
+  "scripts": {
+  "test": "hardhat test"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "ethers": "^6.15.0",
+    "hardhat": "^2.26.2"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3"
+  }
+}
